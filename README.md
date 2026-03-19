@@ -1,17 +1,15 @@
-Automation for the page: UltimateQA, for fullfill text fields.
+Automation Framework for UltimateQA
 
-Description
-This is a simple automation project designed to fill out text fields on the "Ultimate QA" page. It includes 6 test cases using the Page Object Model (POM). The tests cover filling out name fields (1 and 2), message fields (1 and 2), and submitting both forms.
+Description: A streamlined automation project designed to validate form fields on the UltimateQA platform. This project implements the Page Object Model (POM) across 6 test cases, covering name and message field inputs, as well as form submissions. The automation is executed using the Google Chrome browser.
 
-Prerequisites
-You will need to install the following packages to run the tests:
-pytest
-selenium
+Prerequisites: To run these tests, the following packages are required:
+* Pytest
+* Selenium
+* ChromeDriver (matching your installed Google Chrome version).
 
-Requirements
-Python 3 and pip installed.
-ChromeDriver (matching your Google Chrome version).
+Methodology: Utilizing Chrome DevTools, I identified and captured selectors for the automation framework. Using PyCharm with Pytest and Selenium, I developed a structured codebase to automate text field interactions and form logic.
 
-Note
-This is a small practice project. The locators were organized following the POM pattern to ensure clean and maintainable code. The test cases focus on sending names, messages, and verifying the form submissions.
+Tools: PyCharm, Selenium, ChromeDriver.
+
+Results: The automation of text fields and their subsequent form submissions was successful, ensuring data integrity and UI functionality.
  
